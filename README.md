@@ -1,2 +1,0 @@
-# dashboard-ECG
-ECG dashboard
